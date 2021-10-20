@@ -1,1 +1,1 @@
-Wide World is a culture website with articles about unique places. It has wiki features and a social aspect. It is a clone of [Atlas Obscura](www.atlasobscura.com).
+Wide World is a culture website with articles about unique places. It has wiki features and a social aspect. It is a clone of [Atlas Obscura](http://www.atlasobscura.com).
