@@ -30,7 +30,7 @@
 * `initial_author_id` references `users`
 * index on `initial_author_id`
 
-## `location-editors`
+## `location_editors`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -40,5 +40,32 @@
 | updated_at  | datetime  | not null                       |
 
 * `editor_id` references `users`
-* `location_id` references `location`
-* Big picture: This table will allow a location page to display a list of all users who have contributed wiki-style to the location description.               
+* `location_id` references `locations`
+* Big picture: This table will allow a location page to display a list of all users who have contributed wiki-style to the location description.   
+
+
+## `location_visits`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| location_id | integer   | not null, indexed, foreign key |
+| visitor_id  | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |    
+
+* `location_id` references `locations`
+* `visitor_id` references `users`    
+* Big picture: This table will allow a location page to display how many people have been there, and a user page to display a list of places the user has visited.
+
+## `location_want_to_visits`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| location_id | integer   | not null, indexed, foreign key |
+| visitor_id  | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |  
+
+* `location_id` references `locations`
+* `visitor_id` references `users`    
+* Big picture: This table will allow a location page to display how many people want to visit it, and a user page to display a list of places the user wants to visit. Because this table looks so much like the other one, I would consider merging them in a master `location_visit_tags` table that had a column of `visit_tag_type` that was restricted to `visited` and `want_to_visit`.
