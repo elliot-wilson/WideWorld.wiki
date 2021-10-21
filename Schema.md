@@ -27,4 +27,4 @@
 | created_at             | datetime  | not null              |
 | updated_at             | datetime  | not null              |
 
-* index on 'initial_author_id'
+* index on `initial_author_id`
