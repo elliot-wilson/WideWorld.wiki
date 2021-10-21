@@ -69,3 +69,13 @@
 * `location_id` references `locations`
 * `visitor_id` references `users`    
 * Big picture: This table will allow a location page to display how many people want to visit it, and a user page to display a list of places the user wants to visit. Because this table looks so much like the other one, I would consider merging them in a master `location_visit_tags` table that had a column of `visit_tag_type` that was restricted to `visited` and `want_to_visit`.
+
+## `user-lists`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null                       |
+| author_id   | integer   | not null, indexed, foreign key |
+
+* `author_id` references `users`
+* index on `author_id`, `[:author_id, :title], unique: true`
