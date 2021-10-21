@@ -14,7 +14,8 @@ Here is an outline of its features along with a timeline for implementing them. 
 ### Days 4 and 5: Articles - Advanced Setup
 * Users can mark locations as "Visited" or "Want to Visit"
 * Articles will display a count of how many people have marked the location with each Tag
-* Users must be logged in to tag locations
+* Locations can be added to lists by users
+* Users must be logged in to tag locations and add locations to lists
 
 ### Day 6: Homepage
 * Homepage will display previews of randomly selected articles
@@ -23,6 +24,7 @@ Here is an outline of its features along with a timeline for implementing them. 
 ### Day 7: User Profile
 * User profile will display general information about a user (username, when they joined, optional photo, etc.)
 * User profile will display maps of places a user has been and wants to go
+* User profile will display their location-lists
 
 ### Day 8: QA and Advanced Styling
 * Spend an hour or two interacting with site as different kinds of user
