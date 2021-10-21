@@ -71,13 +71,14 @@
 * Big picture: This table will allow a location page to display how many people want to visit it, and a user page to display a list of places the user wants to visit. Because this table looks so much like the other one, I would consider merging them in a master `location_visit_tags` table that had a column of `visit_tag_type` that was restricted to `visited` and `want_to_visit`.
 
 ## `user_location_lists`
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| title       | string    | not null                       |
-| author_id   | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |  
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| id                | integer   | not null, primary key          |
+| title             | string    | not null                       |
+| description       | text      | not null, limit: 280           |
+| author_id         | integer   | not null, indexed, foreign key |
+| created_at        | datetime  | not null                       |
+| updated_at        | datetime  | not null                       |  
 
 * `author_id` references `users`
 * index on `author_id`, `[:author_id, :title], unique: true`
