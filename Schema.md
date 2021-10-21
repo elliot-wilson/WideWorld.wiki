@@ -12,3 +12,19 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+
+## 'locations'
+| column name            | data type | details               |
+|------------------------|-----------|-----------------------|
+| id                     | integer   | not null, primary key |
+| title                  | string    | not null              |
+| summary                | text      | not null, limit: 280  |
+| address                | string    | not null              |
+| description            | text      | not null              |
+| additional_information | text      | limit: 500            |
+| official_website       | string    |                       |
+| initial_author_id      | integer   | not null, indexed     |
+| created_at             | datetime  | not null              |
+| updated_at             | datetime  | not null              |
+
+* index on 'initial_author_id'
