@@ -1,4 +1,5 @@
-`{
+```js
+{
 > entities:
 > > locations: {
 > > > 1: {
