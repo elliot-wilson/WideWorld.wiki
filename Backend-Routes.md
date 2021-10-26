@@ -1,4 +1,4 @@
-`session`
+## `session`
 * `POST /api/session` - login
 * `DELETE /api/session` - logout
 
