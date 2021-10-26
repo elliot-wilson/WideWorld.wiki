@@ -8,7 +8,7 @@
 * `/signup` - sign-up page
     * `SessionForm`
 
-
+## Location Page
 * `/locations/:id` - location profile
     * `LocationDisplayContainer` - high-level component that pulls in all location info
 
@@ -28,7 +28,7 @@
 * `/places/:id/edit` - edit location
     `LocationForm`
 
-
+## User Page
 * `/users/:id` - user profile
 
     * `ProfileSidebar` - displays general profile info ('joined in 2018')
