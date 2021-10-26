@@ -3,7 +3,7 @@
 * `/` - homepage
 
 * `/sign-in` - sign-in page
-> * `SessionForm`
+    * `SessionForm`
 * `/signup` - sign-up page
 > * `SessionForm`
 
