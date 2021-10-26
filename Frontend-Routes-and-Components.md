@@ -2,10 +2,12 @@
 
 * `/` - homepage
 
+
 * `/sign-in` - sign-in page
     * `SessionForm`
 * `/signup` - sign-up page
     * `SessionForm`
+
 
 * `/locations/:id` - location profile
     * `LocationDisplayContainer` - high-level component that pulls in all location info
@@ -20,10 +22,12 @@
             * `LocationDetailsDescription`
             * `LocationDetailsSidebar`
 
+
 * `/places/new` - add location
     `LocationForm`
 * `/places/:id/edit` - edit location
     `LocationForm`
+
 
 * `/users/:id` - user profile
 
@@ -34,6 +38,7 @@
         * `HighlightedPlacesMap` - map of places
         * `HighlightedPlacesIndex` - index of places
             * `HighlightedPlacesIndexItem` - individual place in index
+
 
 * `/users/:id/lists` - user's lists
 * `/users/:id/lists/:listid` - specific list
