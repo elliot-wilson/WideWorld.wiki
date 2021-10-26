@@ -19,6 +19,6 @@
 * `POST /api/location_list` - add new list
 * `DELETE /api/location_list/:id` - remove list
 
-`location_listing`
+## `location_listing`
 * `POST /api/location_listing` - add location to list
 * `DELETE /api/location_listing/:id` - remove location from list
