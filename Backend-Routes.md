@@ -2,20 +2,20 @@
 * `POST /api/session` - login
 * `DELETE /api/session` - logout
 
-`users`
+## `users`
 * `GET /api/users/:id` - get user info
 * `POST /api/users` - add new user
 
-`locations`
+## `locations`
 * `POST /api/locations` - create new place
 * `GET /api/locations/:id` - show place info
 * `PATCH /api/locations/:id` - edit place info
 
-`location_visits`
+## `location_visits`
 * `POST /api/location_visits/` - add new Visit to location
 * `DELETE /api/location_visits/:id` - remove Visit from location
 
-`location_lists`
+## `location_lists`
 * `POST /api/location_list` - add new list
 * `DELETE /api/location_list/:id` - remove list
 
