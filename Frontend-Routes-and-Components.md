@@ -5,29 +5,29 @@
 * `/sign-in` - sign-in page
     * `SessionForm`
 * `/signup` - sign-up page
-> * `SessionForm`
+    * `SessionForm`
 
 * `/locations/:id` - location profile
-> * `LocationDisplayContainer`
-> > * `LocationHeaderContainer`
-> > > * `LocationHeader`
-> > > * `LocationVisitButtons`
-> > * `LocationPictureContainer`
-> > * `LocationDetailsContainer`
-> > > * `LocationDetailsDescription`
-> > > * `LocationDetailsSidebar`
->
+    * `LocationDisplayContainer`
+        * `LocationHeaderContainer`
+            * `LocationHeader`
+            * `LocationVisitButtons`
+        * `LocationPictureContainer`
+        * `LocationDetailsContainer`
+            * `LocationDetailsDescription`
+            * `LocationDetailsSidebar`
+
 * `/places/new` - add location
-> `LocationForm`
+    `LocationForm`
 * `/places/:id/edit` - edit location
-> `LocationForm`
+    `LocationForm`
 
 * `/users/:id` - user profile
-> * `ProfileSidebar`
-> * `HighlightedPlacesContainer`
-> > * `HighlightedPlacesMap`
-> > * `HighlightedPlacesIndex`
-> > > * `HighlightedPlacesIndexItem`
+    * `ProfileSidebar`
+    * `HighlightedPlacesContainer`
+        * `HighlightedPlacesMap`
+        * `HighlightedPlacesIndex`
+            * `HighlightedPlacesIndexItem`
 
 * `/users/:id/lists` - user's lists
 * `/users/:id/lists/:listid` - specific list
