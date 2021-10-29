@@ -20,6 +20,8 @@
 | title                  | string    | not null                           |
 | summary                | text      | not null, limit: 280               |
 | address                | string    | not null                           |
+| lat                    | float     |                                    |
+| lng                    | float     |                                    |
 | description            | text      | not null                           |
 | additional_information | text      | limit: 500                         |
 | official_website       | string    |                                    |
