@@ -17,7 +17,7 @@
 | column name            | data type | details                            |
 |------------------------|-----------|------------------------------------|
 | id                     | integer   | not null, primary key              | 
-| title                  | string    | not null                           |
+| title                  | string    | not null, unque                    |
 | summary                | text      | not null, limit: 280               |
 | address                | string    | not null                           |
 | lat                    | float     |                                    |
