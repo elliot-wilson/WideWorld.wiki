@@ -43,7 +43,6 @@
 
 * `editor_id` references `users`
 * `location_id` references `locations`
-* Big picture: This table will allow a location page to display a list of all users who have contributed wiki-style to the location description.   
 
 
 ## `location_visits`
@@ -57,7 +56,6 @@
 
 * `location_id` references `locations`
 * `visitor_id` references `users`    
-* Big picture: This table will allow a location page to display how many people have been there, and a user page to display a list of places the user has visited.
 
 ## `location_want_to_visits`
 | column name | data type | details                        |
@@ -70,7 +68,6 @@
 
 * `location_id` references `locations`
 * `visitor_id` references `users`    
-* Big picture: This table will allow a location page to display how many people want to visit it, and a user page to display a list of places the user wants to visit. Because this table looks so much like the other one, I would consider merging them in a master `location_visit_tags` table that had a column of `visit_tag_type` that was restricted to `visited` and `want_to_visit`.
 
 ## `user_location_lists`
 | column name       | data type | details                        |
@@ -84,7 +81,6 @@
 
 * `author_id` references `users`
 * index on `author_id`, `[:author_id, :title], unique: true`
-* Big picture: This table will allow a user to create their own lists (e.g. _Coolest Castles_ or _Roadtrip with Elliot 2021_).
 
 ## `location_listings`
 
@@ -99,4 +95,3 @@
 * `location_id` references `locations`
 * `list_id` references `user_location_lists`
 * uniqueness validation on `[:location_id, :list_id]`
-* Big picture: This table will store the actual listings of locations in lists. You can use it to build a user's list page, and it can also allow a location page to show a list of lists that it is included on.
