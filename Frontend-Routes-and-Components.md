@@ -9,7 +9,7 @@
     * `SessionForm`
 
 ## Location Pages
-* `/locations/:id` - location profile
+* `/locations/:locationId` - location profile
     * `LocationDisplayContainer` - high-level component that pulls in all location info
 
         * `LocationHeaderContainer` - displays title/tagline
@@ -25,11 +25,11 @@
 
 * `/location/new` - add location
     * `LocationForm`
-* `/location/:id/edit` - edit location
+* `/location/:locationId/edit` - edit location
     * `LocationForm`
 
 ## User Pages
-* `/users/:id` - user profile
+* `/users/:userId` - user profile
 
     * `ProfileSidebar` - displays general profile info ('joined in 2018')
 
@@ -40,5 +40,5 @@
             * `HighlightedPlacesIndexItem` - individual place in index
 
 
-* `/users/:id/lists` - user's lists
-* `/users/:id/lists/:listid` - specific list
+* `/users/:userId/lists` - user's lists
+* `/users/:userId/lists/:listId` - specific list
