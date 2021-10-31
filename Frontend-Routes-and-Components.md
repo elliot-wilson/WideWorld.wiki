@@ -24,9 +24,9 @@
 
 
 * `/location/new` - add location
-    `LocationForm`
+    * `LocationForm`
 * `/location/:id/edit` - edit location
-    `LocationForm`
+    * `LocationForm`
 
 ## User Pages
 * `/users/:id` - user profile
