@@ -16,6 +16,7 @@
 * `POST /api/locations` - create new place
 * `GET /api/locations/:id` - show place info
 * `PATCH /api/locations/:id` - edit place info
+* `DELETE /api/locations/:id` - delete place info
 
 ### `location_visits`
 * `POST /api/location_visits/` - add new Visit to location
