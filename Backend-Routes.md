@@ -1,3 +1,8 @@
+# HTML
+* `GET /` `StaticPagesController#root`
+***
+
+
 ## `session`
 * `POST /api/session` - login
 * `DELETE /api/session` - logout
