@@ -32,7 +32,7 @@
 * `initial_author_id` references `users`
 * index on `initial_author_id`
 
-## `location_editors`
+## `location_edits`
 |  column name  | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
